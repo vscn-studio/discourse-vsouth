@@ -1,0 +1,12 @@
+en:
+  js:
+    login:
+      vintage_story:
+        name: "Vintage Story"
+        title: "Log in with Vintage Story"
+        sr_title: "Log in with Vintage Story"
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          vsouth_vintage_story: "Vintage Story login"

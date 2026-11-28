@@ -1,0 +1,25 @@
+en:
+  site_settings:
+    vsouth_vintage_story_enabled: "Enable Vintage Story login and account association. Users must register a community account and connect it first."
+    vsouth_vintage_story_name: "Provider name in associated accounts and authentication messages. Leave blank to use the current language's translation."
+    vsouth_vintage_story_login_title: "Login button and authentication page title. Leave blank to use the current language's translation."
+    vsouth_vintage_story_game_version: "Fallback game version when the official version service is unavailable."
+  vsouth_vintage_story:
+    name: "Vintage Story"
+    title: "Log in with %{provider}"
+    description: "Use your game account email and password. Your community sends them to the official %{provider} authentication service and does not save them."
+    email: "Game account email"
+    password: "Game account password"
+    totpcode: "Verification code (optional)"
+    totp_hint: "If you enabled two-step verification, enter the six-digit code from your authenticator app."
+    submit: "Continue"
+    cancel: "Return to the community"
+    bind_required: "Register and log in to your community account first, then connect %{provider} under Preferences → Account → Associated accounts."
+    account_in_use: "This %{provider} account is already connected to another community account. Disconnect it there first."
+    errors:
+      invalid_input: "Enter your game email and password. Verification codes must contain six digits."
+      authentication_failed: "Login failed. Check your game account email, password, and verification code."
+      requiretotpcode: "Enter the verification code from your authenticator app and re-enter your game email and password."
+      wrongtotpcode: "The verification code is incorrect. Try a fresh code and re-enter your game email and password."
+      unavailable: "The %{provider} authentication service is temporarily unavailable. Please try again later."
+      rate_limited: "Too many login attempts. Please try again in ten minutes."

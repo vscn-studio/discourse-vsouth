@@ -1,0 +1,47 @@
+.vsouth-login {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 30em;
+  margin: 2em auto;
+  padding: 1.5em;
+  background: var(--secondary);
+  border: 1px solid var(--content-border-color);
+  border-radius: var(--d-border-radius);
+
+  h1 {
+    font-size: var(--font-up-3);
+    overflow-wrap: anywhere;
+  }
+
+  &__description {
+    margin-bottom: 1.5em;
+  }
+
+  .control-group {
+    margin-bottom: 1em;
+
+    label {
+      display: block;
+      margin-bottom: 0.5em;
+    }
+
+    input {
+      box-sizing: border-box;
+      width: 100%;
+      margin-bottom: 0;
+    }
+  }
+
+  &__hint {
+    margin: 0.5em 0 0;
+    color: var(--primary-medium);
+    font-size: var(--font-down-1);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5em;
+  }
+}

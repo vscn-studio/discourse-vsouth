@@ -1,0 +1,25 @@
+zh_CN:
+  site_settings:
+    vsouth_vintage_story_enabled: "启用 Vintage Story 登录及账号绑定。玩家需先注册社区账号并完成绑定。"
+    vsouth_vintage_story_name: "关联账号和认证提示中的提供方名称。留空时使用当前语言的翻译。"
+    vsouth_vintage_story_login_title: "登录按钮和认证页面的标题。留空时使用当前语言的翻译。"
+    vsouth_vintage_story_game_version: "官方版本服务不可用时提交的备用游戏版本号。"
+  vsouth_vintage_story:
+    name: "复古物语"
+    title: "使用%{provider}登录"
+    description: "请输入游戏账号的邮箱和密码。社区会将其提交至%{provider}官方认证服务，不会保存这些凭据。"
+    email: "游戏账号邮箱"
+    password: "游戏账号密码"
+    totpcode: "验证码（可选）"
+    totp_hint: "如已开启两步验证，请填写验证器应用生成的六位验证码。"
+    submit: "继续"
+    cancel: "返回社区"
+    bind_required: "请先注册并登录社区账号，再到“个人设置 → 账号 → 关联账号”中绑定%{provider}。"
+    account_in_use: "此%{provider}账号已绑定其他社区账号，请先在原账号中解除绑定。"
+    errors:
+      invalid_input: "请输入游戏邮箱和密码；验证码应为六位数字。"
+      authentication_failed: "登录失败，请检查游戏账号邮箱、密码和验证码。"
+      requiretotpcode: "请输入验证器应用生成的验证码，并重新填写游戏邮箱和密码。"
+      wrongtotpcode: "验证码错误，请使用新验证码并重新填写游戏邮箱和密码。"
+      unavailable: "%{provider}官方认证服务暂时不可用，请稍后重试。"
+      rate_limited: "登录尝试过于频繁，请十分钟后重试。"

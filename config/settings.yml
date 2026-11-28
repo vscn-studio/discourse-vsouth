@@ -1,0 +1,9 @@
+vsouth_vintage_story:
+  vsouth_vintage_story_enabled:
+    default: false
+  vsouth_vintage_story_name:
+    default: ""
+  vsouth_vintage_story_login_title:
+    default: ""
+  vsouth_vintage_story_game_version:
+    default: "1.22.7"

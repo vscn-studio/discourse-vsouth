@@ -1,0 +1,35 @@
+<% content_for :title, VSouthVintageStory.login_title %>
+
+<section class="vsouth-login" aria-labelledby="vsouth-login-title">
+  <h1 id="vsouth-login-title"><%= VSouthVintageStory.login_title %></h1>
+  <p class="vsouth-login__description"><%= VSouthVintageStory.translate("description") %></p>
+
+  <% if error %>
+    <div class="alert alert-error" role="alert"><%= VSouthVintageStory.translate("errors.#{error}") %></div>
+  <% end %>
+
+  <form method="post" action="<%= callback_path %>">
+    <input type="hidden" name="state" value="<%= state %>">
+
+    <div class="control-group">
+      <label for="vsouth-email"><%= VSouthVintageStory.translate("email") %></label>
+      <input id="vsouth-email" type="email" name="vsouth_game_email" autocomplete="username" maxlength="254" required autofocus>
+    </div>
+
+    <div class="control-group">
+      <label for="vsouth-password"><%= VSouthVintageStory.translate("password") %></label>
+      <input id="vsouth-password" type="password" name="password" autocomplete="current-password" maxlength="1024" required>
+    </div>
+
+    <div class="control-group">
+      <label for="vsouth-totp"><%= VSouthVintageStory.translate("totpcode") %></label>
+      <input id="vsouth-totp" type="text" name="totpcode" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" aria-describedby="vsouth-totp-hint">
+      <p id="vsouth-totp-hint" class="vsouth-login__hint"><%= VSouthVintageStory.translate("totp_hint") %></p>
+    </div>
+
+    <div class="vsouth-login__actions">
+      <button type="submit" class="btn btn-primary"><%= VSouthVintageStory.translate("submit") %></button>
+      <a href="<%= Discourse.base_path("/") %>" class="btn btn-flat"><%= VSouthVintageStory.translate("cancel") %></a>
+    </div>
+  </form>
+</section>

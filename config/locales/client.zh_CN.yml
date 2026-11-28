@@ -1,0 +1,12 @@
+zh_CN:
+  js:
+    login:
+      vintage_story:
+        name: "复古物语"
+        title: "使用复古物语登录"
+        sr_title: "使用复古物语登录"
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          vsouth_vintage_story: "复古物语登录"
